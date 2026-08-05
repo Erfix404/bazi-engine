@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bazi-engine"
+version = "1.0.0"
+description = "Zero-dependency, deterministic BaZi (Four Pillars of Destiny) engine in pure Python with astronomical solar-term boundaries."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Erfan Ashouri" }]
+keywords = [
+    "bazi", "four-pillars", "eight-character", "chinese-astrology",
+    "zodiac", "four-pillars-of-destiny", "heavenly-stems",
+    "earthly-branches", "astronomy", "solar-term",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Erfix404/bazi-engine"
+Repository = "https://github.com/Erfix404/bazi-engine"
+Issues = "https://github.com/Erfix404/bazi-engine/issues"
+
+[project.scripts]
+bazi = "bazi_engine.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bazi_engine*"]
